@@ -1,0 +1,5 @@
+*.exe
+*.zip
+*.crash.txt
+logs/
+diagnostics/
