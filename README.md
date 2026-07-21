@@ -7,6 +7,12 @@ This repository documents a reproducible Blender 3.6.23 crash on Intel HD Graphi
 The investigation has been submitted to Blender's official tracker as
 [`blender/blender#161728`](https://projects.blender.org/blender/blender/issues/161728).
 
+## Intel graphics community record
+
+The legacy Windows driver/compiler behavior is also documented in the Intel
+Graphics Community:
+[`Intel HD 4000 driver 10.18.10.5161 GLSL symbol miscompile crashes Blender 3.6.23`](https://community.intel.com/t5/Graphics/Intel-HD-4000-driver-10-18-10-5161-GLSL-symbol-miscompile/m-p/1754452).
+
 ## Environment
 
 - Blender 3.6.23 Windows x64

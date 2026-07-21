@@ -3,6 +3,9 @@
 Submitted to Blender's official tracker as
 [`blender/blender#161728`](https://projects.blender.org/blender/blender/issues/161728).
 
+The driver/compiler finding is also published in the Intel Graphics Community:
+[`Intel HD 4000 driver 10.18.10.5161 GLSL symbol miscompile crashes Blender 3.6.23`](https://community.intel.com/t5/Graphics/Intel-HD-4000-driver-10-18-10-5161-GLSL-symbol-miscompile/m-p/1754452).
+
 ## Title
 
 Blender 3.6.23 crashes on Intel HD 4000 after motion-path GLSL compile failure
