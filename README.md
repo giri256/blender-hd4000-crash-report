@@ -2,6 +2,11 @@
 
 This repository documents a reproducible Blender 3.6.23 crash on Intel HD Graphics 4000 under Windows 10.
 
+## Official Blender issue
+
+The investigation has been submitted to Blender's official tracker as
+[`blender/blender#161728`](https://projects.blender.org/blender/blender/issues/161728).
+
 ## Environment
 
 - Blender 3.6.23 Windows x64

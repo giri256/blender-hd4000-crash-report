@@ -1,5 +1,8 @@
 # Tracker-ready bug report
 
+Submitted to Blender's official tracker as
+[`blender/blender#161728`](https://projects.blender.org/blender/blender/issues/161728).
+
 ## Title
 
 Blender 3.6.23 crashes on Intel HD 4000 after motion-path GLSL compile failure
